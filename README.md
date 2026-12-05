@@ -17,8 +17,9 @@ Neural VR puts **NVIDIA DLSS 5 neural rendering** on the picture inside your
 headset, in almost any VR game or VR mod. It also adds **post-processing** and
 **frame generation**, each of which works with or without DLSS 5.
 Only the images sent to the headset are changed. Your desktop is never touched.
+<img width="2306" height="1240" alt="2026-12-05 15_27_11-" src="https://github.com/user-attachments/assets/adabd014-1fad-42d5-8493-0b18d5e0b302" />
 
-<img width="2293" height="1192" alt="2026-11-17 19_51_00-Neural Rendering VR — DLSS 5 for VR" src="https://github.com/user-attachments/assets/82a5bf54-5a4d-4e11-b007-d14322fe1460" />
+
 
 <img width="3420" height="2668" alt="xrbridgehost_2026-11-17_00-07-49_left" src="https://github.com/user-attachments/assets/6a1cfe2a-22d1-4ab6-bb36-ffe9310e8770" />
 <img width="3458" height="2502" alt="judgment_2026-11-11_00-13-08_left" src="https://github.com/user-attachments/assets/817cd1fa-c067-430c-9dc5-a1e337fe9ab8" />
@@ -89,7 +90,7 @@ use the wheel to scroll. Every change applies live.
 | | |
 |---|---|
 | ![DLSS 5](docs/images/panel-dlss5.png) **DLSS 5**: look, passes, temporal history, performance | ![Fovea](docs/images/panel-fovea.png) **Fovea**: foveated DLSS 5, NR resolution, cadence |
-| ![Game](docs/images/panel-game.png) **Game**: post-processing, 3D strength, world scale | ![Framegen](docs/images/panel-framegen.png) **Framegen**: method, frames, latency, AER |
+| ![Game](docs/images/panel-game.png) **Game**: post-processing, 3D strength, world scale | ![Framegen](docs/images/panel-framegen.png) **Framegen**: method, frames, extrapolation, AER |
 | ![Runtimes](docs/images/panel-runtimes.png) **Runtimes**: OpenXR, SteamVR, Oculus, screenshots | ![Panel](docs/images/panel-panel.png) **Panel**: size, place and opacity |
 | ![Camera](docs/images/panel-camera.png) **Camera**: move the game's centre | ![Fill](docs/images/panel-fill.png) **Fill**: edge fill around the game |
 
