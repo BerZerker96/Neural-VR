@@ -32,7 +32,7 @@ Only the images sent to the headset are changed. Your desktop is never touched.
 |---|---|---|
 | 🧠 | **DLSS 5 in VR** | Neural rendering on each eye. It is foveated: full quality where you look, lighter at the edges. |
 | 🎨 | **Post-processing** | Sharpening, fine detail, SMAA, bloom, dehaze and colour. |
-| 🎞️ | **Frame generation** | 2x, 3x, 4x or Adaptive, with FidelityFX-style flow, or DLSS Gen. Supports AER mods. |
+| 🎞️ | **Frame generation** | **OFXR-Bridge's frame generation**, ported (all credit to [OFXR-Bridge](https://github.com/tig3rmast3r/OFXR-Bridge) by tig3rmast3r and its [fork](https://github.com/djules75/OFXR-Bridge) by djules75): its frame synthesis and its three methods - FidelityFX, NVIDIA Optical Flow (Fast / Medium / Slow, 50-100 % scale, bidirectional) and DLSS Gen. 2x, 3x, 4x or Adaptive, interpolation or extrapolation. Needs no game motion vectors, depth or in-game DLSS / upscaling: the motion comes from the finished VR images, so it works in any VR game or mod, every graphics API and runtime. Supports AER mods. |
 | 👁️ | **Game foveation** | The game shades less outside the fovea (VRS), so it runs faster. |
 | 🎥 | **Camera & fill** | Move the game's centre, and fill the black area around the image. |
 | 🕶️ | **In-headset panel** | Press **F12** to change everything without taking the headset off. |
@@ -65,10 +65,13 @@ In the Layer Installer:
 - **Download DLSS Gen** fetches NVIDIA's `nvngx_dlssg.dll` from their
   Streamline SDK. It needs an RTX 40 or 50 GPU.
 
-FidelityFX needs no download.
+FidelityFX and NVIDIA Optical Flow need no download. DLSS Gen gets its motion
+from this app's own optical flow, never from the game, so it works in every VR
+game and mod too.
 
 **4 · Play**
 Start a VR game. It appears under **Live** in the app.
+
 
 | Key | Action |
 |---|---|
@@ -77,8 +80,6 @@ Start a VR game. It appears under **Live** in the app.
 | **Ctrl+F6** | Frame generation on / off |
 | **Ctrl+F7** | Post-processing on / off |
 | **Ctrl+F12** | Screenshot |
-
----
 
 ## 🕶️ The VR panel
 
@@ -132,9 +133,29 @@ MinGW-w64 (GCC 13+) on Linux or MSYS2:
 
 ## 💜 Credits
 
-The idea of running DLSS 5 on a finished image came from
-**[NeuralScreen](https://github.com/perseval-BLR/NeuralScreen)** by perseval-BLR.
-None of its code is used.
+## 💜 Credits
+
+Thanks to these projects. Some code is used under their licences; others gave
+ideas only. [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) says which.
+
+| Project | What it helped with |
+|---|---|
+| [NeuralScreen](https://github.com/perseval-BLR/NeuralScreen) | The idea of running DLSS 5 on a finished image |
+| [RenoDX](https://github.com/clshortfuse/renodx) | DLSS 5 settings and NR resolution ideas |
+| [DLSS 5 Swapper](https://github.com/rakanki911/DLSS5-Swapper) | Where to get the NR model |
+| [OFXR-Bridge](https://github.com/tig3rmast3r/OFXR-Bridge) by **tig3rmast3r** and its [fork](https://github.com/djules75/OFXR-Bridge) by **djules75** | **The frame generation method itself.** Neural VR's frame generation is a port of OFXR-Bridge's: its frame synthesis (`frame_synthesis.hlsl`), its FidelityFX / NVIDIA Optical Flow / DLSS Gen methods and their options (NVIDIA presets, calculation scale, bidirectional), and it follows OFXR's frame pacing and AER approach. GPL-3.0 / LGPL-3.0-or-later; details in `THIRD_PARTY_NOTICES.md` |
+| [CheekyFoveatedDLSS](https://github.com/ClarkCheekyKent/CheekyFoveatedDLSS) | Foveated DLSS 5 and frame generation ideas |
+| [OptiScaler](https://github.com/optiscaler/OptiScaler) / [CrOptiScaler](https://github.com/CantinkerousFinagler/CrOptiScaler) | Compatibility and DLSS tuning ideas |
+| [ANR](https://github.com/apex-compute/ANR) | Frame generation through fades and flashes |
+| nr-bridge, GITC-Uplift, dlss5-bridge | DLSS 5 cost and driver findings |
+| AMD FidelityFX | The optical flow behind the FidelityFX method (as OFXR-Bridge uses it) and CAS sharpening |
+| NVIDIA DLSS, Optical Flow SDK, NVAPI | DLSS 5, DLSS Gen, hardware optical flow, game foveation |
+| [openvr_foveated](https://github.com/fholger/openvr_foveated) | Game render foveation |
+| [SMAA](https://github.com/iryoku/smaa), Clarity (Ioxa) | Anti-aliasing and Dehaze |
+| [Dear ImGui](https://github.com/ocornut/imgui) | The VR panel |
+| [MinHook](https://github.com/TsudaKageyu/minhook) | Hooks |
+| [OpenXR SDK](https://github.com/KhronosGroup/OpenXR-SDK), [Vulkan-Headers](https://github.com/KhronosGroup/Vulkan-Headers) | Runtime and graphics APIs |
+| [PimaxXR](https://github.com/mbucchia/Pimax-OpenXR) | Eye tracking |
 
 ---
 
