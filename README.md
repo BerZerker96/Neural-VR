@@ -19,8 +19,6 @@ headset, in almost any VR game or VR mod. It also adds **post-processing** and
 Only the images sent to the headset are changed. Your desktop is never touched.
 <img width="2306" height="1240" alt="2026-12-05 15_27_11-" src="https://github.com/user-attachments/assets/adabd014-1fad-42d5-8493-0b18d5e0b302" />
 
-
-
 <img width="3420" height="2668" alt="xrbridgehost_2026-11-17_00-07-49_left" src="https://github.com/user-attachments/assets/6a1cfe2a-22d1-4ab6-bb36-ffe9310e8770" />
 <img width="3458" height="2502" alt="judgment_2026-11-11_00-13-08_left" src="https://github.com/user-attachments/assets/817cd1fa-c067-430c-9dc5-a1e337fe9ab8" />
 <img width="3114" height="2544" alt="cyberpunk2077_2026-11-10_01-05-14_left" src="https://github.com/user-attachments/assets/87ea7fcf-057d-411e-98ff-f5169d53100b" />
@@ -120,19 +118,6 @@ Osiris VR
 Don't use it in online games with anti-cheat.
 
 ---
-
-## 🔧 Building
-
-MinGW-w64 (GCC 13+) on Linux or MSYS2:
-
-```
-./build.sh                  # → dist/NeuralRenderingVR/
-./tests/build_tests.sh      # optional tests
-```
-
----
-
-## 💜 Credits
 
 ## 💜 Credits
 
